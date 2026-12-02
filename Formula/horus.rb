@@ -1,25 +1,25 @@
 class Horus < Formula
   desc "Local-first, source-aware production-incident investigation engine"
   homepage "https://horus.sh"
-  version "0.24.6"
+  version "0.24.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.6/horus-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "021e8cc571e1fd3b1d527c92b8972889ed4127e528438429493f862948855150"
+      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.8/horus-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "341efe9cb389adb0b69c2d16c521969d5d5fdb84052877f4f1b68c2df7a2715c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.6/horus-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "5b70d8017f67868068b13e555322b33ae280811f80a15c6e79098db096ff287c"
+      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.8/horus-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "43edaad8f945c31cad1aa6a8cb880fcdbe09641afb9904f281c3684c2b5406dd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.6/horus-cli-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b8aad7cccded3cdbe8fa66eb936c0ae072bdb6050b533981a371a98f88fbb3da"
+      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.8/horus-cli-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f71845b580a21ae7606b46bec4ae540ef7c3eafc5deeafa176d8cb7822e525b8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.6/horus-cli-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f45465928945cf5f37d43c82329cf78866b7f662f0cdee49d3fa66771ab88dbf"
+      url "https://github.com/Meritt-dev/horus/releases/download/v0.24.8/horus-cli-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "25f3f435c2ac48fc464dffb2e94682651317cefa12adc86bdc3fead15117d5f0"
     end
   end
   license "MIT"
